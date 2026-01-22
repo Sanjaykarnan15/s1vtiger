@@ -1,0 +1,15 @@
+POMClass\CreateNewLeadsPage.class
+genericeUtility\Ipathutility.class
+genericeUtility\JavaUtility.class
+genericeUtility\ListenersImplementation.class
+genericeUtility\PropertiesUtilty.class
+genericeUtility\SeleniumUtility.class
+POMClass\LoginPage.class
+POMClass\HomePage.class
+POMClass\Home.class
+genericeUtility\RetryAnalyzerImplementaion.class
+genericeUtility\BaseClass.class
+POMClass\ContactsPage.class
+POMClass\CreateNewContactsPage.class
+genericeUtility\ExcelUtility.class
+POMClass\LeadsPage.class
