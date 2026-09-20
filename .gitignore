@@ -1,0 +1,18 @@
+# Maven
+target/
+
+# TestNG generated output
+test-output/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# OS generated files
+.DS_Store
+Thumbs.db
